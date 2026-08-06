@@ -1,0 +1,41 @@
+[project]
+name = "ptx"
+version = "1.0.0"
+description = "Automate the building of texture definition xml files for Stalker Anomaly"
+requires-python = ">=3.12"
+dependencies = [
+    "click>=8.4.2",
+    "psd-tools>=1.17.4",
+    "xmltodict>=1.0.4",
+    "xmlschema>=4.3.2"
+]
+
+[project.scripts]
+ptx = "ptx.ptx:cli"
+
+[build-system]
+requires = ["flit_core<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.briefcase]
+project_name = "ptx"
+bundle = "com.example"
+version = "1.0.0"
+url = "https://github/antglobes/ptx"
+license.file = "LICENSE.txt"
+author = "antglobes"
+author_email = "antglobes@gmail.com"
+
+[tool.briefcase.app.ptx]
+formal_name = "ptx"
+description = "PSD to XML. Automate the building of texture definition xml files for Stalker Anomaly"
+long_description = "PSD to XML. Automate the building of texture definition xml files for Stalker Anomaly"
+sources = [ "src/ptx"]
+console_app = true
+requires = [
+    "click>=8.4.2",
+    "psd-tools>=1.17.4",
+    "xmltodict>=1.0.4",
+    "xmlschema>=4.3.2"
+
+]
